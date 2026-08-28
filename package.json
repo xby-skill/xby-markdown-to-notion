@@ -1,0 +1,41 @@
+{
+  "name": "xby-markdown-to-notion",
+  "version": "1.0.0",
+  "description": "一个将Markdown内容转换为Notion API兼容格式的MCP服务器，适用于内容管理和开发集成。",
+  "keywords": [
+    "xby-markdown-to-notion",
+    "xby",
+    "markdown",
+    "to",
+    "notion",
+    "Markdown",
+    "转",
+    "Notion",
+    "转换器"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-markdown-to-notion.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-markdown-to-notion/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
